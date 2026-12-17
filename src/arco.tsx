@@ -1,5 +1,5 @@
 import * as React from 'react'
-import { Arco as HostArco } from '@dsh-plugin/dsh-loader/client'
+import { Arco as HostArco } from './foundation/arco.js'
 import { Modal, Drawer, prepareModalOptions, type ModalConfirmOptions } from './feedback/panel.js'
 import { useDshPopupContainer } from './foundation/provider.js'
 import { Message, Notification } from './feedback/global.js'

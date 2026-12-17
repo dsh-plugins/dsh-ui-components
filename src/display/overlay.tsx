@@ -8,7 +8,7 @@
  * @module @dsh-plugin/dsh-ui-components/display/overlay
  */
 import * as React from 'react'
-import { Arco } from '@dsh-plugin/dsh-loader/client'
+import { Arco } from '../foundation/arco.js'
 import { wrapScopedPopup } from '../foundation/scoped-popup.js'
 import { injectDisplayStyles } from './styles.js'
 import { HeroChevronDown } from '../foundation/hero-icons.js'

@@ -8,7 +8,7 @@
  * @module @dsh-plugin/dsh-ui-components/basic/form
  */
 import * as React from 'react'
-import { Arco } from '@dsh-plugin/dsh-loader/client'
+import { Arco } from '../foundation/arco.js'
 import { cx, injectUiStyle } from '../foundation/style.js'
 import { injectBasicStyles } from './styles.js'
 

@@ -1,5 +1,5 @@
 import * as React from 'react'
-import { Arco } from '@dsh-plugin/dsh-loader/client'
+import { Arco } from '../foundation/arco.js'
 import { componentProps } from '../foundation/component-props.js'
 
 /** 独立标签输入的样式不影响 Select 等组件内部复用的标签输入。 */

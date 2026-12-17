@@ -7,7 +7,7 @@
  * @module @dsh-plugin/dsh-ui-components/display/label
  */
 import * as React from 'react'
-import { Arco } from '@dsh-plugin/dsh-loader/client'
+import { Arco } from '../foundation/arco.js'
 import { cx } from '../foundation/style.js'
 import { injectDisplayStyles } from './styles.js'
 import { HeroTag } from './hero-tag.js'

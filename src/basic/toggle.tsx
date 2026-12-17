@@ -8,7 +8,7 @@
  * @module @dsh-plugin/dsh-ui-components/basic/toggle
  */
 import * as React from 'react'
-import { Arco } from '@dsh-plugin/dsh-loader/client'
+import { Arco } from '../foundation/arco.js'
 import { injectBasicStyles } from './styles.js'
 
 /** {@link Checkbox} 的 props。 */

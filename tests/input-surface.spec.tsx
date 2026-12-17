@@ -10,7 +10,6 @@ import { Input } from '../src/basic/input.js'
 import { DshProvider } from '../src/foundation/provider.js'
 
 const styles = new Map<string, string>()
-vi.mock('@dsh-plugin/dsh-loader/client', async () => ({ Arco: await import('@arco-design/web-react') }))
 vi.mock('../src/foundation/style.js', async (load) => ({
   ...await load<typeof import('../src/foundation/style.js')>(),
   injectUiStyle: (id: string, css: string) => { styles.set(id, css) },

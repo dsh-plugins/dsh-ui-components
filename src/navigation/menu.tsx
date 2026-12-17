@@ -4,7 +4,7 @@
  * @module @dsh-plugin/dsh-ui-components/navigation/menu
  */
 import * as React from 'react'
-import { Arco } from '@dsh-plugin/dsh-loader/client'
+import { Arco } from '../foundation/arco.js'
 import { cx } from '../foundation/style.js'
 import { injectNavigationStyles } from './styles.js'
 

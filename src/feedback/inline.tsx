@@ -4,7 +4,7 @@
  * @module @dsh-plugin/dsh-ui-components/feedback/inline
  */
 import * as React from 'react'
-import { Arco } from '@dsh-plugin/dsh-loader/client'
+import { Arco } from '../foundation/arco.js'
 import { injectFeedbackStyles } from './styles.js'
 import { componentProps } from '../foundation/component-props.js'
 import { HeroProgress } from './hero-progress.js'

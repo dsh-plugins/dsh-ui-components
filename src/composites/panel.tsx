@@ -8,7 +8,8 @@
  * @module @dsh-plugin/dsh-ui-components/composites/panel
  */
 import * as React from 'react'
-import { Arco, Scrollbar } from '@dsh-plugin/dsh-loader/client'
+import { Arco } from '../foundation/arco.js'
+import { Scrollbar } from '../foundation/scrollbar.js'
 import { PopupContext } from '../foundation/provider.js'
 import { cx } from '../foundation/style.js'
 import { IconButton } from '../basic/icon-button.js'

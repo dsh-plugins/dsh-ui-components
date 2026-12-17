@@ -1,6 +1,6 @@
 import * as React from 'react'
 import dayjs, { type Dayjs } from 'dayjs'
-import { Arco as HostArco } from '@dsh-plugin/dsh-loader/client'
+import { Arco as HostArco } from '../foundation/arco.js'
 import { wrapScopedPopup } from '../foundation/scoped-popup.js'
 import { componentProps } from '../foundation/component-props.js'
 import { renderDateInput, type DateInputDraft } from './date-input.js'

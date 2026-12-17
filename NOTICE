@@ -12,8 +12,8 @@
  *
  * 2. Arco Design（@arco-design/web-react 2.66.18，MIT License）
  *    https://github.com/arco-design/arco-design
- *    本包不复制、不打包 Arco 源码，仅在运行期通过 @dsh-plugin/dsh-loader
- *    提供的 Arco 单例使用其组件，并以 CSS 变量重绑的方式覆盖其外观。
+ *    本包直接依赖 @arco-design/web-react 并内联其经过作用域与主题适配的基础 CSS，
+ *    通过 React 19 适配与 CSS 变量重绑方式呈现与 DSH 一致的外观。
  *
  * 3. DeepSeek Harness 设计令牌（--dsw-*）
  *    令牌名称与取值来自 DSH 源码 packages/client/ui-theme/src/styles/。

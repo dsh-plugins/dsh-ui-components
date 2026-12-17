@@ -1,5 +1,5 @@
 import * as React from 'react'
-import { Arco } from '@dsh-plugin/dsh-loader/client'
+import { Arco } from '../foundation/arco.js'
 import { componentProps } from '../foundation/component-props.js'
 
 export const statusIcons = {

@@ -4,9 +4,11 @@ import { expect, it, vi } from 'vitest'
 import { DshProvider } from '../src/foundation/provider.js'
 import { Popover } from '../src/display/overlay.js'
 
-vi.mock('@dsh-plugin/dsh-loader/client', async () => ({
-  Arco: await import('@arco-design/web-react'),
-  injectStyle: () => { throw new Error('服务端没有样式挂载点') },
+vi.mock('../src/foundation/style.js', async (load) => ({
+  ...(await load<typeof import('../src/foundation/style.js')>()),
+  injectStyle: () => {
+    throw new Error('服务端没有样式挂载点')
+  },
 }))
 
 it('服务端保留普通内容和浮层触发器', () => {

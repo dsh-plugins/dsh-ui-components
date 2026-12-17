@@ -13,7 +13,7 @@ import { fileURLToPath } from 'node:url'
 const root = join(dirname(fileURLToPath(import.meta.url)), '..')
 
 /** 允许出现字面色值的文件，相对仓库根。 */
-const ALLOWED = new Set(['src/foundation/bridge.ts', 'src/foundation/palette.ts'])
+const ALLOWED = new Set(['src/foundation/bridge.ts', 'src/foundation/palette.ts', 'src/foundation/arco-base-css.ts'])
 
 /** 逐条检查规则：命中即报错。 */
 const RULES = [

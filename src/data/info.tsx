@@ -4,7 +4,7 @@
  * @module @dsh-plugin/dsh-ui-components/data/info
  */
 import * as React from 'react'
-import { Arco } from '@dsh-plugin/dsh-loader/client'
+import { Arco } from '../foundation/arco.js'
 import { injectDataStyles } from './styles.js'
 import { useDshPopupContainer } from '../foundation/provider.js'
 import { HeroCalendar } from './hero-picker.js'

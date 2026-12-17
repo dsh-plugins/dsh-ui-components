@@ -1,5 +1,5 @@
 import * as React from 'react'
-import { Arco as HostArco } from '@dsh-plugin/dsh-loader/client'
+import { Arco as HostArco } from '../foundation/arco.js'
 
 /** 默认圆环采用 HeroUI 渐变；调用方提供的图标、元素和点阵参数继续交由 Arco。 */
 export const HeroSpin: typeof HostArco.Spin = React.forwardRef((props, ref) => {

@@ -1,13 +1,12 @@
 /**
  * 样式注入与类名拼接。
  *
- * 样式以字符串常量形式注入，消费方不需要任何 CSS 处理管线。注入走
- * `@dsh-plugin/dsh-loader/client` 的 `injectStyle`，它带 `data-plugin` /
- * `data-plugin-css` 归属属性，宿主热重载时可以回收。
+ * 样式以字符串常量形式注入，消费方不需要任何 CSS 处理管线。注入通过本地
+ * 幂等的 `injectStyle` 向 `document.head` 写入带 `data-plugin` /
+ * `data-plugin-css` 归属属性的 `<style>` 标签，避免重复挂载。
  *
  * @module @dsh-plugin/dsh-ui-components/foundation/style
  */
-import { injectStyle } from '@dsh-plugin/dsh-loader/client'
 
 /** 本包在宿主样式归属属性中使用的插件 id。 */
 export const OWNER = '@dsh-plugin/dsh-ui-components'
@@ -20,6 +19,30 @@ export const PORTAL_ID = 'dsh-ui-portal'
 
 /**
  * 幂等注入一张样式表。
+ *
+ * @param pluginId - 样式归属的插件或模块 id。
+ * @param cssId - 表内唯一标识，例如 `foundation/bridge.css`。
+ * @param css - 样式表文本。
+ * @returns 释放函数，移除本次注入的标签；重复注入或无 DOM 时返回空实现。
+ */
+export function injectStyle(pluginId: string, cssId: string, css: string): () => void {
+  if (typeof document === 'undefined' || !css) { return () => {} }
+  const tagId = `${pluginId}/${cssId}`
+  if (document.querySelector(`style[data-plugin-css="${tagId}"]`) !== null) {
+    return () => {}
+  }
+  const style = document.createElement('style')
+  style.dataset.plugin = pluginId
+  style.dataset.pluginCss = tagId
+  style.textContent = css
+  document.head.appendChild(style)
+  return () => {
+    style.remove()
+  }
+}
+
+/**
+ * 幂等注入本包的样式表。
  *
  * @param cssId - 表内唯一标识，例如 `foundation/bridge.css`。
  * @param css - 样式表文本。

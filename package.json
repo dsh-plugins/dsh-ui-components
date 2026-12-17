@@ -1,7 +1,7 @@
 {
   "name": "@dsh-plugin/dsh-ui-components",
-  "version": "0.1.0",
-  "description": "基于宿主 Arco Design React、采用 HeroUI 风格并覆盖完整 Arco 组件的 DSH 组件库。",
+  "version": "0.2.0",
+  "description": "采用 HeroUI 风格并覆盖完整 Arco Design React 组件能力的 DSH 独立组件库。",
   "type": "module",
   "main": "lib/index.js",
   "types": "lib/index.d.ts",
@@ -36,6 +36,7 @@
   "scripts": {
     "gen:icons": "node scripts/gen-icons.mjs",
     "gen:tokens": "node scripts/gen-host-tokens.mjs",
+    "gen:arco-css": "node scripts/gen-arco-css.mjs",
     "build": "tsc -p tsconfig.build.json",
     "typecheck": "tsc -p tsconfig.json --noEmit",
     "test": "vitest run",
@@ -52,7 +53,7 @@
     "access": "public"
   },
   "engines": {
-    "node": ">=24.9.0"
+    "node": "^24.22.3 || >=26.13.1"
   },
   "repository": {
     "type": "git",
@@ -73,11 +74,11 @@
     "react"
   ],
   "dependencies": {
+    "@arco-design/web-react": "^2.66.18",
     "@icon-park/react": "^1.4.2",
     "dayjs": "1.11.23"
   },
   "peerDependencies": {
-    "@dsh-plugin/dsh-loader": "^2.0.0-0",
     "react": ">=18",
     "react-dom": ">=18"
   },
@@ -90,14 +91,13 @@
     }
   },
   "devDependencies": {
-    "@arco-design/web-react": "^2.66.18",
-    "@dsh-plugin/dsh-loader": "^2.0.0-0",
     "@testing-library/dom": "^10.4.0",
     "@testing-library/react": "^16.1.0",
     "@types/node": "^26.6.6",
     "@types/react": "^18.3.31",
     "@types/react-dom": "^18.3.7",
     "jsdom": "^25.0.0",
+    "postcss": "^8.5.26",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "typescript": "^7.0.2",

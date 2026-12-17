@@ -4,7 +4,7 @@
  * @module @dsh-plugin/dsh-ui-components/data/collection
  */
 import * as React from 'react'
-import { Arco } from '@dsh-plugin/dsh-loader/client'
+import { Arco } from '../foundation/arco.js'
 import { HeroTree } from './hero-tree.js'
 import { HeroSpin } from '../display/hero-spin.js'
 import { cx } from '../foundation/style.js'

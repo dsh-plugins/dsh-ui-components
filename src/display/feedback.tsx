@@ -4,7 +4,7 @@
  * @module @dsh-plugin/dsh-ui-components/display/feedback
  */
 import * as React from 'react'
-import { Arco } from '@dsh-plugin/dsh-loader/client'
+import { Arco } from '../foundation/arco.js'
 import { HeroSpin } from './hero-spin.js'
 import { injectDisplayStyles } from './styles.js'
 

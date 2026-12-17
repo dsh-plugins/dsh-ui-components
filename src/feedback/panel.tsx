@@ -10,7 +10,8 @@
  * @module @dsh-plugin/dsh-ui-components/feedback/panel
  */
 import * as React from 'react'
-import { Arco, Scrollbar } from '@dsh-plugin/dsh-loader/client'
+import { Arco } from '../foundation/arco.js'
+import { Scrollbar } from '../foundation/scrollbar.js'
 import { ensureOverlayContainer, injectUiStyle } from '../foundation/style.js'
 import { useDshPopupContainer } from '../foundation/provider.js'
 import { BRIDGE_CSS, HERO_CSS, HERO_COMPONENT_CSS } from '../foundation/bridge.js'

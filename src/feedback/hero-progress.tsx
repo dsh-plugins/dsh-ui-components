@@ -1,5 +1,5 @@
 import * as React from 'react'
-import { Arco } from '@dsh-plugin/dsh-loader/client'
+import { Arco } from '../foundation/arco.js'
 import { componentProps } from '../foundation/component-props.js'
 
 /** 默认圆环采用 HeroUI 的几何比例，显式尺寸、轨道与文本交由 Arco。 */

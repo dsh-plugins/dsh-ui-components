@@ -1,5 +1,5 @@
 import * as React from 'react'
-import { Arco as HostArco } from '@dsh-plugin/dsh-loader/client'
+import { Arco as HostArco } from '../foundation/arco.js'
 
 const Tree = React.forwardRef<InstanceType<typeof HostArco.Tree>, React.ComponentPropsWithoutRef<typeof HostArco.Tree>>((props, ref) => <HostArco.Tree {...props} ref={ref} renderExtra={node => <>
   {props.renderExtra?.(node)}

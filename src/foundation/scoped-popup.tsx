@@ -1,5 +1,5 @@
 import * as React from 'react'
-import { Arco } from '@dsh-plugin/dsh-loader/client'
+import { Arco } from './arco.js'
 import { useDshPopupContainer } from './provider.js'
 
 /**

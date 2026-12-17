@@ -7,7 +7,7 @@
  * @module @dsh-plugin/dsh-ui-components/basic/select
  */
 import * as React from 'react'
-import { Arco } from '@dsh-plugin/dsh-loader/client'
+import { Arco } from '../foundation/arco.js'
 import { injectBasicStyles } from './styles.js'
 import { type FieldSize } from './input.js'
 import { HeroChevronDown } from '../foundation/hero-icons.js'

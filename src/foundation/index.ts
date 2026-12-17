@@ -6,7 +6,9 @@
 export { BRIDGE_CSS, BRIDGE_PALETTE, HERO_CSS } from './bridge.js'
 export { DshProvider, useDshPopupContainer, type DshProviderProps, type DshRadius, type DshTheme } from './provider.js'
 export { G, OVERLAY_MAX_HEIGHT, overlayMaxHeight } from './tokens.js'
-export { OWNER, PORTAL_ID, ROOT_CLASS, cx, injectUiStyle } from './style.js'
+export { OWNER, PORTAL_ID, ROOT_CLASS, cx, injectStyle, injectUiStyle } from './style.js'
+export { ensureArcoRuntime } from './arco.js'
+export { Scrollbar, type ScrollbarProps } from './scrollbar.js'
 export {
   DSH_ICON_CONFIG,
   DshIconProvider,

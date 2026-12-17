@@ -2,7 +2,7 @@
 
 `@dsh-plugin/dsh-ui-components` 为 DSH 插件提供采用 HeroUI 风格的 React 组件库，保留 Arco Design 全部能力、DSH 组合组件与 IconPark 图标。
 
-组件交互使用 `dsh-loader` 提供的 Arco 单例，样式由本包按需注入。消费方将 React、React DOM 和 `@dsh-plugin/dsh-loader/client` 保持为外部依赖。
+组件直接依赖 `@arco-design/web-react` 并自托管样式注入与主题同步，无需 `dsh-loader`。消费方仅需将 React 与 React DOM 保持为外部依赖。
 
 ```sh
 npm install @dsh-plugin/dsh-ui-components

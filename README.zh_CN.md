@@ -8,7 +8,7 @@
 npm install @dsh-plugin/dsh-ui-components
 ```
 
-`react`、`react-dom` 与 `@dsh-plugin/dsh-loader` 为 peer dependencies，由 DSH 宿主提供。本包以逐文件 ESM 和类型声明发布，由消费方打包器内联；组件样式通过 loader 按需注入，消费方无需增加 CSS 编译管线。
+`react` 与 `react-dom` 为 peer dependencies，由 DSH 宿主提供；`@arco-design/web-react` 作为直接依赖由本包引入。本包以逐文件 ESM 和类型声明发布，由消费方打包器内联；组件与 Arco 基础样式均由本包按需注入并同步宿主主题，消费方无需依赖 `dsh-loader` 或增加 CSS 编译管线。
 
 ```tsx
 import { Arco, Button, Card, DshProvider, Field, Input, Switch } from '@dsh-plugin/dsh-ui-components'
@@ -37,7 +37,6 @@ const CLIENT_EXTERNALS = [
   'react/jsx-runtime',
   'react-dom',
   'react-dom/client',
-  '@dsh-plugin/dsh-loader/client',
 ]
 ```
 

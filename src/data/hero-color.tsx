@@ -1,5 +1,5 @@
 import * as React from 'react'
-import { Arco as HostArco } from '@dsh-plugin/dsh-loader/client'
+import { Arco as HostArco } from '../foundation/arco.js'
 import { wrapScopedPopup } from '../foundation/scoped-popup.js'
 import { colorVariables } from './color-model.js'
 

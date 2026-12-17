@@ -8,7 +8,7 @@
  * @module @dsh-plugin/dsh-ui-components/basic/button
  */
 import * as React from 'react'
-import { Arco } from '@dsh-plugin/dsh-loader/client'
+import { Arco } from '../foundation/arco.js'
 import { injectBasicStyles } from './styles.js'
 
 /** 按钮的视觉层级。 */

@@ -1,5 +1,5 @@
 import * as React from 'react'
-import { Scrollbar } from '@dsh-plugin/dsh-loader/client'
+import { Scrollbar } from '../foundation/scrollbar.js'
 import { injectUiStyle } from '../foundation/style.js'
 
 /** 使用宿主滚动容器，在仍有内容的边缘显示 HeroUI 渐隐。 */

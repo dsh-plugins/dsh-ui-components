@@ -1,5 +1,5 @@
 import * as React from 'react'
-import { Arco } from '@dsh-plugin/dsh-loader/client'
+import { Arco, ensureArcoRuntime } from './arco.js'
 import { BRIDGE_CSS, HERO_CSS, HERO_COMPONENT_CSS } from './bridge.js'
 import { ROOT_CLASS, ensureOverlayContainer, injectUiStyle } from './style.js'
 import { injectBasicStyles } from '../basic/styles.js'
@@ -56,6 +56,7 @@ function resolveTheme(theme: DshTheme): 'light' | 'dark' {
 
 /** 注入完整主题，以 body 级独立容器隔离浮层并避免父元素裁切。 */
 export function DshProvider({ children, className, style, theme = 'host', radius = 'md', reducedMotion, direction = 'ltr', overlayInset, overlayRadius }: DshProviderProps): React.ReactElement {
+  ensureArcoRuntime()
   injectUiStyle('foundation/bridge.css', BRIDGE_CSS)
   injectBasicStyles()
   injectDisplayStyles()

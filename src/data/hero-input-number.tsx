@@ -1,5 +1,5 @@
 import * as React from 'react'
-import { Arco as HostArco } from '@dsh-plugin/dsh-loader/client'
+import { Arco as HostArco } from '../foundation/arco.js'
 
 /** 默认步进图标使用原尺寸 SVG，数值格式、边界与长按仍交由 Arco。 */
 export const HeroInputNumber: typeof HostArco.InputNumber = React.forwardRef((props, ref) => {
